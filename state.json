@@ -5,72 +5,73 @@
     "err_soylem": "2026-11-24T19:52:36.184955+00:00",
     "err_humanitas": "2026-07-01T19:47:36.427551+00:00",
     "err_litandhum": "2026-07-07T22:09:50.932503+00:00",
-    "err_diledeara": "2026-08-18T09:27:25.899021+00:00"
+    "err_diledeara": "2026-08-18T09:27:25.899021+00:00",
+    "err_nesir": "2026-12-07T18:16:55.837959+00:00"
   },
   "soylem": {
     "open": false,
-    "checked_at": "2026-12-07T17:19:24.416892+00:00",
+    "checked_at": "2026-12-07T18:12:10.045736+00:00",
     "latest_issue": "Cilt 11 Sayı 3"
   },
   "iulitera": {
     "open": false,
-    "checked_at": "2026-12-07T17:19:44.389590+00:00",
+    "checked_at": "2026-12-07T18:12:40.015165+00:00",
     "latest_issue": "Cilt 36 Sayı 1"
   },
   "deuefad": {
     "open": true,
-    "checked_at": "2026-12-07T17:20:01.937628+00:00",
+    "checked_at": "2026-12-07T18:12:55.383143+00:00",
     "latest_issue": "Cilt 13 Sayı 2"
   },
   "diledeara": {
     "open": false,
-    "checked_at": "2026-12-07T17:20:21.304336+00:00"
+    "checked_at": "2026-12-07T18:13:23.942729+00:00"
   },
   "eeder": {
     "open": false,
-    "checked_at": "2026-12-07T17:20:38.368596+00:00",
+    "checked_at": "2026-12-07T18:13:47.025470+00:00",
     "latest_issue": "Cilt 10 Sayı 2"
   },
   "humanitas": {
     "open": false,
-    "checked_at": "2026-12-07T17:20:55.037269+00:00",
+    "checked_at": "2026-12-07T18:14:21.244877+00:00",
     "latest_issue": "Cilt 14 Sayı 28"
   },
   "sosbilder": {
     "open": false,
-    "checked_at": "2026-12-07T17:20:55.037290+00:00",
+    "checked_at": "2026-12-07T18:14:21.244907+00:00",
     "manual": true
   },
   "cankujhss": {
     "open": true,
-    "checked_at": "2026-12-07T17:21:13.055315+00:00"
+    "checked_at": "2026-12-07T18:14:40.611298+00:00"
   },
   "sefad": {
     "open": false,
-    "checked_at": "2026-12-07T17:21:13.055336+00:00",
+    "checked_at": "2026-12-07T18:14:40.611333+00:00",
     "manual": true
   },
   "suitder": {
     "open": false,
-    "checked_at": "2026-12-07T17:21:23.900079+00:00"
+    "checked_at": "2026-12-07T18:14:59.100892+00:00"
   },
   "litandhum": {
     "open": false,
-    "checked_at": "2026-12-07T17:21:35.498664+00:00"
+    "checked_at": "2026-12-07T18:15:18.144948+00:00"
   },
   "udekad": {
     "open": false,
-    "checked_at": "2026-12-07T17:21:48.872268+00:00",
+    "checked_at": "2026-12-07T18:15:35.337593+00:00",
     "latest_issue": "Cilt 9 Sayı 3"
   },
   "dtcf": {
     "open": false,
-    "checked_at": "2026-12-07T17:22:01.615286+00:00",
+    "checked_at": "2026-12-07T18:15:55.349499+00:00",
     "latest_issue": "Cilt 66 Sayı 1"
   },
   "huefd": {
     "open": false,
-    "checked_at": "2026-12-07T17:22:15.621717+00:00",
+    "checked_at": "2026-12-07T18:16:10.764296+00:00",
     "latest_issue": "Cilt 43 Sayı 1"
   },
   "nesir": {
@@ -79,30 +80,30 @@
   },
   "ceviri": {
     "open": false,
-    "checked_at": "2026-12-07T17:22:41.665744+00:00"
+    "checked_at": "2026-12-07T18:17:08.427590+00:00"
   },
   "dilder": {
     "open": true,
-    "checked_at": "2026-12-07T17:22:52.232106+00:00",
+    "checked_at": "2026-12-07T18:17:27.150425+00:00",
     "latest_issue": "Cilt 177 Sayı 1"
   },
   "trkede": {
     "open": true,
-    "checked_at": "2026-12-07T17:23:02.630000+00:00",
+    "checked_at": "2026-12-07T18:17:52.553095+00:00",
     "latest_issue": "Cilt 16 Sayı 32"
   },
   "dilarast": {
     "open": true,
-    "checked_at": "2026-12-07T17:23:14.726470+00:00",
+    "checked_at": "2026-12-07T18:18:26.005774+00:00",
     "latest_issue": "Cilt 20 Sayı 39"
   },
   "bilig": {
     "open": false,
-    "checked_at": "2026-12-07T17:23:22.752853+00:00"
+    "checked_at": "2026-12-07T18:18:41.455159+00:00"
   },
   "fe": {
     "open": true,
-    "checked_at": "2026-12-07T17:23:32.748696+00:00",
+    "checked_at": "2026-12-07T18:18:53.954025+00:00",
     "latest_issue": "Cilt 32 Sayı 128"
   },
   "_history": [
