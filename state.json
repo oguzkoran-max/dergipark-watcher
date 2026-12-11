@@ -10,108 +10,103 @@
   },
   "soylem": {
     "open": false,
-    "checked_at": "2026-12-10T17:36:08.173274+00:00",
+    "checked_at": "2026-12-11T08:48:45.619909+00:00",
     "latest_issue": "Cilt 11 Sayı 3"
   },
   "iulitera": {
     "open": false,
-    "checked_at": "2026-12-10T17:36:13.316302+00:00",
+    "checked_at": "2026-12-11T08:48:51.299546+00:00",
     "latest_issue": "Cilt 36 Sayı 1"
   },
   "deuefad": {
     "open": true,
-    "checked_at": "2026-12-10T17:36:18.435010+00:00",
+    "checked_at": "2026-12-11T08:48:56.826138+00:00",
     "latest_issue": "Cilt 13 Sayı 2"
   },
   "diledeara": {
     "open": false,
-    "checked_at": "2026-12-10T17:36:23.433390+00:00"
+    "checked_at": "2026-12-11T08:49:02.396036+00:00"
   },
   "eeder": {
     "open": false,
-    "checked_at": "2026-12-10T17:36:28.355430+00:00",
+    "checked_at": "2026-12-11T08:49:08.142575+00:00",
     "latest_issue": "Cilt 10 Sayı 2"
   },
   "humanitas": {
     "open": false,
-    "checked_at": "2026-12-10T17:36:33.370931+00:00",
+    "checked_at": "2026-12-11T08:49:13.800373+00:00",
     "latest_issue": "Cilt 14 Sayı 28"
   },
   "sosbilder": {
     "open": false,
-    "checked_at": "2026-12-10T17:36:33.370955+00:00",
+    "checked_at": "2026-12-11T08:49:13.800400+00:00",
     "manual": true
   },
   "cankujhss": {
     "open": true,
-    "checked_at": "2026-12-10T17:36:38.513560+00:00"
+    "checked_at": "2026-12-11T08:49:19.781944+00:00"
   },
   "sefad": {
     "open": false,
-    "checked_at": "2026-12-10T17:36:38.513586+00:00",
+    "checked_at": "2026-12-11T08:49:19.781973+00:00",
     "manual": true
   },
   "suitder": {
     "open": false,
-    "checked_at": "2026-12-10T17:36:43.844608+00:00"
+    "checked_at": "2026-12-11T08:49:25.895763+00:00"
   },
   "litandhum": {
     "open": false,
-    "checked_at": "2026-12-10T17:36:48.977803+00:00"
+    "checked_at": "2026-12-11T08:49:31.272873+00:00"
   },
   "udekad": {
     "open": false,
-    "checked_at": "2026-12-10T17:36:54.001011+00:00",
+    "checked_at": "2026-12-11T08:49:37.082949+00:00",
     "latest_issue": "Cilt 9 Sayı 3"
   },
   "dtcf": {
     "open": false,
-    "checked_at": "2026-12-10T17:36:59.161442+00:00",
+    "checked_at": "2026-12-11T08:49:43.056226+00:00",
     "latest_issue": "Cilt 66 Sayı 1"
   },
   "huefd": {
     "open": false,
-    "checked_at": "2026-12-10T17:37:04.395946+00:00",
+    "checked_at": "2026-12-11T08:49:48.777966+00:00",
     "latest_issue": "Cilt 43 Sayı 1"
   },
   "nesir": {
     "open": false,
-    "checked_at": "2026-12-10T17:37:09.575522+00:00"
+    "checked_at": "2026-12-11T08:49:54.558151+00:00"
   },
   "ceviri": {
     "open": false,
-    "checked_at": "2026-12-10T17:37:14.709840+00:00"
+    "checked_at": "2026-12-11T08:50:00.271462+00:00"
   },
   "dilder": {
     "open": true,
-    "checked_at": "2026-12-10T17:37:19.908093+00:00",
+    "checked_at": "2026-12-11T08:50:06.044107+00:00",
     "latest_issue": "Cilt 177 Sayı 1"
   },
   "trkede": {
     "open": true,
-    "checked_at": "2026-12-10T17:37:24.992730+00:00",
+    "checked_at": "2026-12-11T08:50:11.724535+00:00",
     "latest_issue": "Cilt 16 Sayı 32"
   },
   "dilarast": {
-    "open": true,
-    "checked_at": "2026-12-10T17:37:29.926993+00:00",
+    "open": false,
+    "checked_at": "2026-12-11T08:50:17.893402+00:00",
     "latest_issue": "Cilt 20 Sayı 39"
   },
   "bilig": {
     "open": false,
-    "checked_at": "2026-12-10T17:37:36.450726+00:00"
+    "checked_at": "2026-12-11T08:50:23.795611+00:00"
   },
   "fe": {
     "open": true,
-    "checked_at": "2026-12-10T17:37:41.447781+00:00",
+    "checked_at": "2026-12-11T08:50:28.993167+00:00",
     "latest_issue": "Cilt 32 Sayı 128"
   },
   "_history": [
-    {
-      "at": "2026-11-19T19:51:50.557186+00:00",
-      "slug": "deuefad",
-      "open": false
-    },
     {
       "at": "2026-11-19T19:51:56.519875+00:00",
       "slug": "diledeara",
@@ -256,6 +251,11 @@
       "at": "2026-12-01T05:24:58.556365+00:00",
       "slug": "dilarast",
       "open": true
+    },
+    {
+      "at": "2026-12-11T08:50:17.893424+00:00",
+      "slug": "dilarast",
+      "open": false
     }
   ]
 }
