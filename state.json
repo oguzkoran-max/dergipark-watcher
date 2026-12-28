@@ -10,108 +10,103 @@
   },
   "soylem": {
     "open": false,
-    "checked_at": "2026-12-27T19:22:39.803114+00:00",
+    "checked_at": "2026-12-28T00:30:01.626987+00:00",
     "latest_issue": "Cilt 11 Sayı 4"
   },
   "iulitera": {
     "open": false,
-    "checked_at": "2026-12-27T19:22:45.820301+00:00",
+    "checked_at": "2026-12-28T00:30:07.103636+00:00",
     "latest_issue": "Cilt 36 Sayı 1"
   },
   "deuefad": {
     "open": false,
-    "checked_at": "2026-12-27T19:22:51.740356+00:00",
+    "checked_at": "2026-12-28T00:30:12.025317+00:00",
     "latest_issue": "Cilt 13 Sayı 2"
   },
   "diledeara": {
     "open": false,
-    "checked_at": "2026-12-27T19:22:57.426846+00:00"
+    "checked_at": "2026-12-28T00:30:17.512848+00:00"
   },
   "eeder": {
     "open": false,
-    "checked_at": "2026-12-27T19:23:03.351230+00:00",
+    "checked_at": "2026-12-28T00:30:22.839887+00:00",
     "latest_issue": "Cilt 10 Sayı 2"
   },
   "humanitas": {
     "open": false,
-    "checked_at": "2026-12-27T19:23:09.243603+00:00",
+    "checked_at": "2026-12-28T00:30:28.238166+00:00",
     "latest_issue": "Cilt 14 Sayı 28"
   },
   "sosbilder": {
     "open": false,
-    "checked_at": "2026-12-27T19:23:09.243630+00:00",
+    "checked_at": "2026-12-28T00:30:28.238202+00:00",
     "manual": true
   },
   "cankujhss": {
     "open": true,
-    "checked_at": "2026-12-27T19:23:15.227904+00:00"
+    "checked_at": "2026-12-28T00:30:33.866625+00:00"
   },
   "sefad": {
     "open": false,
-    "checked_at": "2026-12-27T19:23:15.227934+00:00",
+    "checked_at": "2026-12-28T00:30:33.866657+00:00",
     "manual": true
   },
   "suitder": {
     "open": false,
-    "checked_at": "2026-12-27T19:23:21.302855+00:00"
+    "checked_at": "2026-12-28T00:30:39.563745+00:00"
   },
   "litandhum": {
     "open": false,
-    "checked_at": "2026-12-27T19:23:27.009115+00:00"
+    "checked_at": "2026-12-28T00:30:45.088470+00:00"
   },
   "udekad": {
-    "open": true,
-    "checked_at": "2026-12-27T19:23:32.732576+00:00",
+    "open": false,
+    "checked_at": "2026-12-28T00:30:50.672750+00:00",
     "latest_issue": "Cilt 9 Sayı 3"
   },
   "dtcf": {
     "open": false,
-    "checked_at": "2026-12-27T19:23:40.526554+00:00",
+    "checked_at": "2026-12-28T00:30:56.301301+00:00",
     "latest_issue": "Cilt 66 Sayı 1"
   },
   "huefd": {
     "open": false,
-    "checked_at": "2026-12-27T19:23:46.503761+00:00",
+    "checked_at": "2026-12-28T00:31:01.846608+00:00",
     "latest_issue": "Cilt 43 Sayı 2"
   },
   "nesir": {
     "open": false,
-    "checked_at": "2026-12-27T19:23:52.441544+00:00"
+    "checked_at": "2026-12-28T00:31:06.578970+00:00"
   },
   "ceviri": {
     "open": false,
-    "checked_at": "2026-12-27T19:23:58.459050+00:00"
+    "checked_at": "2026-12-28T00:31:11.928304+00:00"
   },
   "dilder": {
     "open": true,
-    "checked_at": "2026-12-27T19:24:04.390709+00:00",
+    "checked_at": "2026-12-28T00:31:17.532981+00:00",
     "latest_issue": "Cilt 177 Sayı 1"
   },
   "trkede": {
     "open": true,
-    "checked_at": "2026-12-27T19:24:10.308268+00:00",
+    "checked_at": "2026-12-28T00:31:22.910763+00:00",
     "latest_issue": "Cilt 16 Sayı 32"
   },
   "dilarast": {
     "open": false,
-    "checked_at": "2026-12-27T19:24:15.576182+00:00",
+    "checked_at": "2026-12-28T00:31:28.421021+00:00",
     "latest_issue": "Cilt 20 Sayı 39"
   },
   "bilig": {
     "open": false,
-    "checked_at": "2026-12-27T19:24:21.558688+00:00"
+    "checked_at": "2026-12-28T00:31:33.782640+00:00"
   },
   "fe": {
     "open": true,
-    "checked_at": "2026-12-27T19:24:26.830408+00:00",
+    "checked_at": "2026-12-28T00:31:39.247236+00:00",
     "latest_issue": "Cilt 32 Sayı 128"
   },
   "_history": [
-    {
-      "at": "2026-11-19T19:52:07.469147+00:00",
-      "slug": "humanitas",
-      "open": false
-    },
     {
       "at": "2026-11-19T19:52:20.783185+00:00",
       "slug": "suitder",
@@ -256,6 +251,11 @@
       "at": "2026-12-25T01:01:29.486873+00:00",
       "slug": "udekad",
       "open": true
+    },
+    {
+      "at": "2026-12-28T00:30:50.672773+00:00",
+      "slug": "udekad",
+      "open": false
     }
   ]
 }
